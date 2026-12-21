@@ -1,0 +1,6 @@
+{
+  "name": "Samarqand Darvozasi",
+  "description": "Asl o'zbek va Yevropa taomlari restorani — onlayn buyurtma va stol band qilish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
